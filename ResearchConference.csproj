@@ -12,8 +12,6 @@
     <PackageReference Include="Microsoft.Extensions.Configuration" Version="10.0.5" />
     <PackageReference Include="Microsoft.Extensions.Configuration.UserSecrets" Version="10.0.5" />
     <PackageReference Include="Npgsql" Version="10.0.2" />
-    <PackageReference Include="NTokenizers.Extensions.Spectre.Console" Version="2.2.0" />
-    <PackageReference Include="SharpConsoleUI" Version="2.4.44" />
     <PackageReference Include="Spectre.Console" Version="0.54.0" />
   </ItemGroup>
 </Project>

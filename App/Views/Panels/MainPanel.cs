@@ -41,6 +41,11 @@ internal class MainPanel : ITUIPanel
 					{
 
 						var researchAreas = controller.GetResearchAreas(controller.User.Id);
+						if (researchAreas.Count == 0)
+						{
+							AnsiConsole.MarkupLine("[red]WARNING[/] You have not selected any Research Areas, please do so before trying to submit an article");
+							break;
+						}
 						var selectAreas =
 							new SelectionPrompt<Guid>()
 								.Title("Select your current [green]Research Area(s)[/]")
